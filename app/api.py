@@ -216,3 +216,19 @@ def dashboard_summary():
 
     finally:
         db.close()
+
+
+# -------------------------------------------------
+# Scientific Evaluation Results
+# -------------------------------------------------
+@app.get("/evaluate")
+def get_evaluation_results():
+    import json
+    from pathlib import Path
+    results_file = Path("app/evaluation_results.json")
+    if not results_file.exists():
+        raise HTTPException(status_code=404, detail="Evaluation results not found.")
+    
+    with open(results_file, "r") as f:
+        return json.load(f)
+
