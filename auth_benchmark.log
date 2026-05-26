@@ -1,0 +1,92 @@
+2026-01-07T08:00:00 Shashwat sshd[100]: Accepted password for ubuntu from 192.168.1.10 port 22 ssh2
+2026-01-07T08:00:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:05:00 Shashwat sshd[101]: Accepted password for developer from 192.168.1.20 port 22 ssh2
+2026-01-07T08:06:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:10:00 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:04 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:08 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:12 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:16 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:20 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:24 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:28 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:32 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:36 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:40 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:44 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:48 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:52 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:10:56 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:00 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:04 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:08 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:12 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:16 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:20 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:24 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:28 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:32 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:36 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:40 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:44 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:48 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:52 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:11:56 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:00 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:12:04 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:08 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:12 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:16 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:20 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:24 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:28 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:32 Shashwat sshd[200]: Failed password for root from 192.168.1.150 port 22 ssh2
+2026-01-07T08:12:36 Shashwat sshd[200]: Failed password for admin from 192.168.1.150 port 22 ssh2
+2026-01-07T08:15:00 Shashwat sshd[300]: Failed password for invalid user postgres from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:02 Shashwat sshd[300]: Failed password for invalid user oracle from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:04 Shashwat sshd[300]: Failed password for invalid user test from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:06 Shashwat sshd[300]: Failed password for invalid user mysql from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:08 Shashwat sshd[300]: Failed password for invalid user user from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:10 Shashwat sshd[300]: Failed password for invalid user guest from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:12 Shashwat sshd[300]: Failed password for invalid user ftp from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:14 Shashwat sshd[300]: Failed password for invalid user mail from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:16 Shashwat sshd[300]: Failed password for invalid user web from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:18 Shashwat sshd[300]: Failed password for invalid user apache from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:20 Shashwat sshd[300]: Failed password for invalid user git from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:22 Shashwat sshd[300]: Failed password for invalid user jenkins from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:24 Shashwat sshd[300]: Failed password for invalid user docker from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:26 Shashwat sshd[300]: Failed password for invalid user sysadmin from 192.168.1.200 port 22 ssh2
+2026-01-07T08:15:28 Shashwat sshd[300]: Failed password for invalid user backup from 192.168.1.200 port 22 ssh2
+2026-01-07T08:18:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:24:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:30:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:30:00 Shashwat sshd[500]: Failed password for root from 192.168.1.50 port 22 ssh2
+2026-01-07T08:30:10 Shashwat sshd[501]: Accepted password for root from 192.168.1.50 port 22 ssh2
+2026-01-07T08:36:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:42:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:45:00 Shashwat sshd[600]: Failed password for invalid user bot_0 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:03 Shashwat sshd[600]: Failed password for invalid user bot_1 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:06 Shashwat sshd[600]: Failed password for invalid user bot_2 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:09 Shashwat sshd[600]: Failed password for invalid user bot_3 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:12 Shashwat sshd[600]: Failed password for invalid user bot_4 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:15 Shashwat sshd[600]: Failed password for invalid user bot_5 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:18 Shashwat sshd[600]: Failed password for invalid user bot_6 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:21 Shashwat sshd[600]: Failed password for invalid user bot_7 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:24 Shashwat sshd[600]: Failed password for invalid user bot_8 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:27 Shashwat sshd[600]: Failed password for invalid user bot_9 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:30 Shashwat sshd[600]: Failed password for invalid user bot_10 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:45:33 Shashwat sshd[600]: Failed password for invalid user bot_11 from 192.168.1.80 port 22 ssh2
+2026-01-07T08:48:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T08:54:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:00:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:06:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:12:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:18:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:24:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:30:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:36:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:42:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:48:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T09:54:00 Shashwat sshd[400]: Failed password for ubuntu from 192.168.1.250 port 22 ssh2
+2026-01-07T10:05:00 Shashwat sshd[401]: Accepted password for ubuntu from 192.168.1.250 port 22 ssh2
