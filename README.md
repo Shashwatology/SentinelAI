@@ -4,7 +4,7 @@
 
 ### **🔒 Academic Classification & Ownership Attribution**
 *   **Sole Author**: **Shashwat Upadhyay**  
-*   **Academic Identity (UID / Email)**: [shashwat.upadhyay24@safi.ac.in](mailto:shashwat.upadhyay24@safi.ac.in)  
+*   **Academic Identity (UID / Email)**: [shashwat.upadhyay24@sakec.ac.in](mailto:shashwat.upadhyay24@sakec.ac.in)  
 *   **Legal Ownership & Copyright**: **© 2026 Shashwat Upadhyay. All rights reserved.**  
     *   *No portion of this repository may be reproduced, distributed, or modified in any form or by any means without the express written permission of the sole author.*
 
@@ -178,4 +178,4 @@ The active command cockpit features a highly polished dark-mode styling:
 
 ### **🔒 Copyright & Contact**
 For inquiries, licensing, or academic replication requests, contact the sole author:  
-**Shashwat Upadhyay** — [shashwat.upadhyay24@safi.ac.in](mailto:shashwat.upadhyay24@safi.ac.in)
+**Shashwat Upadhyay** — [shashwat.upadhyay24@sakec.ac.in](mailto:shashwat.upadhyay24@sakec.ac.in)
