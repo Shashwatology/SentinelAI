@@ -1,0 +1,17 @@
+# SentinelAI demo log - synthetic, no real host or user is involved.
+# Deliberately mixes the two timestamp layouts OpenSSH writes: rsyslog
+# RSYSLOG_FileFormat (ISO-8601, with year) and traditional syslog (no year).
+2026-01-07T08:40:49.123456+05:30 lab-host sshd[419]: Failed password for invalid user admin from 203.0.113.66 port 51422 ssh2
+2026-01-07T08:40:52.004871+05:30 lab-host sshd[419]: Failed password for invalid user root from 203.0.113.66 port 51426 ssh2
+Jan  7 08:40:57 lab-host sshd[420]: Failed password for invalid user oracle from 203.0.113.66 port 51430 ssh2
+Jan  7 08:41:03 lab-host sshd[420]: Failed password for invalid user test from 203.0.113.66 port 51434 ssh2
+2026-01-07T08:41:09.551230+05:30 lab-host sshd[421]: Failed password for invalid user postgres from 203.0.113.66 port 51438 ssh2
+2026-01-07T08:41:15.889004+05:30 lab-host sshd[421]: Failed password for invalid user ubuntu from 203.0.113.66 port 51442 ssh2
+2026-01-07T08:42:02.310077+05:30 lab-host sshd[422]: Failed password for root from 2001:db8::bad port 40212 ssh2
+2026-01-07T08:42:08.660912+05:30 lab-host sshd[422]: Failed password for root from 2001:db8::bad port 40218 ssh2
+Jan  7 08:42:15 lab-host sshd[423]: Failed password for root from 2001:db8::bad port 40224 ssh2
+2026-01-07T08:43:12.447519+05:30 lab-host sshd[424]: Accepted password for ubuntu from 192.168.1.10 port 52114 ssh2
+2026-01-07T08:44:30.118843+05:30 lab-host sshd[425]: Accepted publickey for deploy from 10.0.0.5 port 60310 ssh2: RSA SHA256:8fJ2example
+2026-01-07T08:45:01.902331+05:30 lab-host sshd[426]: Failed password for root from 198.51.100.23 port 33010 ssh2
+2026-01-07T08:45:40.005117+05:30 lab-host sshd[427]: Disconnected from 198.51.100.23 port 33010
+2026-01-07T08:46:12.771490+05:30 lab-host sshd[428]: Failed password for invalid user ftpuser from 203.0.113.66 port 51450 ssh2
