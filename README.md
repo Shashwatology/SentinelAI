@@ -152,9 +152,9 @@ Varying threat weights by **$\pm50\%$** yields a negligible F1 variance of **les
     ```bash
     python -m app.evaluator
     ```
-    *This downloads the CICIDS2017 dataset, runs Stratified 5-Fold CV, and caches results to `app/evaluation_results.json`.*
+    *This runs the Stratified 5-Fold CV over the committed `ssh_patator_dataset.csv`, regenerates `auth_benchmark.log`, and caches results to `app/evaluation_results.json`.*
 
-5.  **Spit Up the Servers**:
+5.  **Start Up the Servers**:
     *   **Backend Server**:
         ```bash
         python -m uvicorn app.api:app --host 127.0.0.1 --port 8000
@@ -163,6 +163,27 @@ Varying threat weights by **$\pm50\%$** yields a negligible F1 variance of **les
         ```bash
         python -m streamlit run dashboard.py
         ```
+
+### **Supported Log Formats**
+`app/log_parser.py` reads both timestamp layouts that appear in `/var/log/auth.log` and normalises every event to ISO-8601:
+
+| Layout | Example |
+| :--- | :--- |
+| rsyslog `RSYSLOG_FileFormat` | `2026-01-07T08:40:49.123456+05:30 host sshd[419]: Failed password for root from 10.0.0.9 port 22 ssh2` |
+| traditional syslog (no year) | `Jan  7 08:40:49 host sshd[419]: Failed password for root from 10.0.0.9 port 22 ssh2` |
+
+The hostname and PID are optional, source addresses may be IPv4 or IPv6, and accepted logins are counted for `password`, `publickey` and `keyboard-interactive/pam`. Analyse any log file with:
+
+```bash
+python -m app.log_parser /var/log/auth.log   # path is optional, this is the default
+```
+
+### **Testing**
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+*`tests/` covers the log parser (both timestamp layouts, IPv4 and IPv6 sources, password and publickey logins), per-IP feature extraction, the risk-level thresholds, the defense action mapping, both anomaly-detection paths, and the FastAPI endpoints end to end against `auth_benchmark.log`. The suite runs against a throwaway SQLite database, so it never touches a local `sentinel.db`.*
 
 ---
 
