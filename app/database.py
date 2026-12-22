@@ -1,7 +1,11 @@
+import os
+
 from sqlalchemy import create_engine, Column, String, Integer, Boolean
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-DATABASE_URL = "sqlite:///./sentinel.db"
+# Override with SENTINEL_DB_URL to point the API at another database; the test
+# suite uses it to run against a throwaway SQLite file.
+DATABASE_URL = os.getenv("SENTINEL_DB_URL", "sqlite:///./sentinel.db")
 
 engine = create_engine(
     DATABASE_URL, connect_args={"check_same_thread": False}
