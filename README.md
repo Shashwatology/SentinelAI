@@ -1,5 +1,7 @@
 # 🛡️ SentinelAI — Adaptive SSH Threat Intelligence & Unsupervised Anomaly Platform
 
+[![tests](https://github.com/Shashwatology/SentinelAI/actions/workflows/tests.yml/badge.svg)](https://github.com/Shashwatology/SentinelAI/actions/workflows/tests.yml)
+
 ---
 
 ### **🔒 Academic Classification & Ownership Attribution**
@@ -164,6 +166,72 @@ Varying threat weights by **$\pm50\%$** yields a negligible F1 variance of **les
         python -m streamlit run dashboard.py
         ```
 
+### **One-Command Demo (no `/var/log/auth.log` required)**
+
+`examples/sample_auth.log` is a small synthetic log committed for this purpose: 14 entries in both timestamp layouts, one IPv4 brute-force source, one IPv6 source, and two ordinary logins. It lets the pipeline be run straight after cloning, without touching a real host log:
+
+```bash
+python -m app.log_parser examples/sample_auth.log
+```
+
+Verbatim output of that command on this repository:
+
+```text
+Parsed 14 log entries from examples/sample_auth.log.
+
+IP: 203.0.113.66
+  Risk Score: 35
+  Risk Level: HIGH
+  Failed Attempts: 7
+  Successful Logins: 0
+  Unique Users Targeted: 7
+  Recommended Actions:
+    - Block IP using firewall:
+    - sudo iptables -A INPUT -s 203.0.113.66 -j DROP
+    - Enable fail2ban rule for SSH brute force
+    - Trigger security alert to SOC team
+
+IP: 2001:db8::bad
+  Risk Score: 9
+  Risk Level: MEDIUM
+  Failed Attempts: 3
+  Successful Logins: 0
+  Unique Users Targeted: 1
+  Recommended Actions:
+    - Monitor IP 2001:db8::bad closely
+    - Increase logging verbosity for SSH service
+
+IP: 192.168.1.10
+  Risk Score: 1
+  Risk Level: LOW
+  Failed Attempts: 0
+  Successful Logins: 1
+  Unique Users Targeted: 1
+  Recommended Actions:
+    - No immediate action required
+
+IP: 10.0.0.5
+  Risk Score: 1
+  Risk Level: LOW
+  Failed Attempts: 0
+  Successful Logins: 1
+  Unique Users Targeted: 1
+  Recommended Actions:
+    - No immediate action required
+
+IP: 198.51.100.23
+  Risk Score: 5
+  Risk Level: MEDIUM
+  Failed Attempts: 1
+  Successful Logins: 0
+  Unique Users Targeted: 1
+  Recommended Actions:
+    - Monitor IP 198.51.100.23 closely
+    - Increase logging verbosity for SSH service
+```
+
+The demo path imports nothing outside the Python standard library, so it also runs before `requirements.txt` is installed.
+
 ### **Supported Log Formats**
 `app/log_parser.py` reads both timestamp layouts that appear in `/var/log/auth.log` and normalises every event to ISO-8601:
 
@@ -194,6 +262,13 @@ The active command cockpit features a highly polished dark-mode styling:
 *   **Glassmorphic Cards**: Glowing visual metrics displaying threat rates, active alerts, and ML anomaly tags.
 *   **Active Heuristic Simulator**: Includes real-time sliders allowing researchers to dynamically change weights and instantly view re-calculated F1-Score graphs over all 15,897 records on the fly.
 *   **Radar Sweep Monitoring**: Live pulsating sidebar scan sweeps.
+
+---
+
+## **8. Known Limitations**
+
+*   **The shipped static model does not run on host logs.** `sentinel_model.pkl` is trained on the 5-column network-flow matrix in `app/model_trainer.py`, while the host plane produces 6 features, because `unique_users_targeted` has no network-plane proxy (see §3). `app/anomaly_detector.py` detects the width mismatch at inference time and falls back instead of raising, so the static-inference path described above is currently unused for every host log. This is documented behaviour, not a fixed issue.
+*   **Every `/analyze` call refits an Isolation Forest.** Because no static model is in play, the anomaly layer fits a fresh Isolation Forest over the IPs present in the current batch (`contamination` scaled to batch size, `random_state=42`) and does not persist it. Anomaly verdicts are therefore batch-relative: the same IP can be flagged in one batch and not in another, and flags are not comparable across runs. Closing this would mean training and shipping a model on the 6-feature host vector, which is not done here.
 
 ---
 
